@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registration Form</title>
+ <style>
+  * {
+    box-sizing: border-box;
+  }
+  
+
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /*background: linear-gradient(0deg, #0e6180 0%,#312738 ,#01285e 30%);*/
+     background: linear-gradient(to bottom, #101828, #002d6b);
+
+  h2 {
+    color: #ffffffdd;
+    margin-bottom: 20px;
+  }
+
+  form {
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    padding: 30px 25px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  select {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: rgba(255, 255, 255, 0.07);
+    color: #e0e0e0;
+    font-size: 1rem;
+    transition: border 0.3s, box-shadow 0.3s;
+  }
+
+  input:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px #4a90e280;
+  }
+
+  input::placeholder {
+    color: #aaa;
+  }
+
+  .gender-group {
+    display: flex;
+    justify-content: space-between;
+    margin: 14px 0;
+    color: #ccc;
+  }
+
+  .gender-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .error {
+    color: #ff6b6b;
+    font-size: 0.85em;
+    margin-top: -6px;
+    margin-bottom: 10px;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }}
+
+  button:hover {
+    background: #357ac8;
+  }
+</style>
+
+
+</head>
+<body>
+
+  <h2>User Registration</h2>
+  <form id="registrationForm">
+    <label>Name:</label>
+    <input type="text" id="name" required />
+    <div class="error" id="nameError"></div>
+
+    <label>Email:</label>
+    <input type="email" id="email" required />
+    <div class="error" id="emailError"></div>
+
+    <label>Password:</label>
+    <input type="password" id="password" required />
+    <div class="error" id="passwordError"></div>
+
+    <label>Confirm Password:</label>
+    <input type="password" id="confirmPassword" required />
+    <div class="error" id="confirmPasswordError"></div>
+
+    <label>Age:</label>
+    <input type="number" id="age" min="1" max="100" required />
+    <div class="error" id="ageError"></div>
+
+ <label>Gender:</label>
+<div class="gender-group">
+  <label><input type="radio" name="gender" value="Male" required /> Male</label>
+  <label><input type="radio" name="gender" value="Female" required /> Female</label>
+</div>
+<div class="error" id="genderError"></div>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <script src="form.js"></script>
+</body>
+</html>
